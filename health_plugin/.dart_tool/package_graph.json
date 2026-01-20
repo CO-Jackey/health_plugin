@@ -1,0 +1,14 @@
+{
+  "roots": [
+    "health_plugin"
+  ],
+  "packages": [
+    {
+      "name": "health_plugin",
+      "version": "0.0.1",
+      "dependencies": [],
+      "devDependencies": []
+    }
+  ],
+  "configVersion": 1
+}
